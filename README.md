@@ -102,8 +102,9 @@ class Tomas:
 | 🏫 | **Escuela Técnica N° 2, Mar del Plata** | 7 años de formación técnica y título de Técnico en Programación. En 7° año hice mis primeras prácticas profesionales. |
 | 💼 | **NextGen IT** · Pasantía (feb–jun 2025) | Desarrollo de Software en una consultora, medio tiempo presencial. |
 | 🎓 | **UBA** · En curso | Ingeniería Informática. |
-| 📜 | **Universidad Nacional de San Martín** | Certificado en Análisis de Datos y Aprendizaje Automático de IA. |
-| 🔐 | **Cisco Networking Academy** | Certificado Introduction to Cybersecurity. |
+| 📜 | **Universidad Nacional de San Martín** · 2025 | Certificado en Análisis de Datos. |
+| 📜 | **Universidad Nacional de San Martín** · 2025 | Certificado en Aprendizaje Automático de IA. |
+| 🔐 | **Cisco Networking Academy** · 2026 | Certificado Introduction to Cybersecurity. |
 
 <details>
 <summary><b>💼 ¿Qué hice en mi pasantía en NextGen IT?</b></summary>
